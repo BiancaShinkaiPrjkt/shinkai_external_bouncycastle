@@ -165,6 +165,7 @@ unbundled_visibility = [
     "//cts/tests/libcore/okhttp",
     "//cts/tests/security",
     "//cts/tests/tests/keystore",
+    "//cts/tests/devicepolicy",
     "//external/android-key-attestation",
     "//external/conscrypt",
     "//external/okhttp",
