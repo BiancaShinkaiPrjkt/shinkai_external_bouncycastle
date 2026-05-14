@@ -192,6 +192,7 @@ unbundled_visibility = [
     "//libcore",
     "//system/extras/verity",
     "//system/security/identity/util",
+    "//test/sts/tests/hostside/test-apps/CVE-2025-48651",
     "//tools/apksig",
     "//tools/security/remote_provisioning/attestation_testing",
     "//vendor:__subpackages__",
