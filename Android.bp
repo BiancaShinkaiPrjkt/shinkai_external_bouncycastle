@@ -189,6 +189,8 @@ unbundled_visibility = [
     "//packages/modules/Virtualization/tests/vm_attestation",
     "//packages/modules/Wifi/service",
     "//packages/modules/Wifi/service/tests/wifitests",
+    "//prebuilts/sdk/current/androidx/m2repository/androidx/appfunctions/appfunctions-testing:__subpackages__",
+    "//prebuilts/sdk/current/androidx/m2repository/androidx/car/app/app-testing:__subpackages__",
     "//libcore",
     "//system/extras/verity",
     "//system/security/identity/util",
