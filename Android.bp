@@ -101,7 +101,10 @@ java_library {
 
     srcs: [":bouncycastle_java_files"],
 
-    libs: ["unsupportedappusage"],
+    libs: [
+        "framework-annotations-lib",
+        "unsupportedappusage",
+    ],
 
     optimize: {
         enabled: true,
@@ -125,7 +128,10 @@ java_library_static {
     srcs: [
         "repackaged/bcprov/src/test/java/**/*.java",
     ],
-    libs: ["bouncycastle"],
+    libs: [
+        "bouncycastle",
+        "framework-annotations-lib",
+    ],
     static_libs: [
         "junit",
         "platform-test-annotations",
@@ -154,6 +160,9 @@ java_library {
     srcs: [
         "repackaged_platform/bcpkix/src/main/java/**/*.java",
         "repackaged_platform/bcprov/src/main/java/**/*.java",
+    ],
+    libs: [
+        "framework-annotations-lib",
     ],
 }
 
